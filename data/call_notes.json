@@ -1,0 +1,42 @@
+[
+  {
+    "id": "call_001",
+    "account_id": "acct_001",
+    "call_date": "2026-04-14",
+    "attendees": ["Sarah Chen (Acme CTO)", "Mike Reyes (Acme VP Data)", "Priya Shah", "Chris Wu (Helix SE)"],
+    "summary": "Demo of warehouse module. Strong positive reception. Acme will pursue Q3 expansion.",
+    "full_notes": "Demo went well. Sarah's team asked detailed questions about query performance at 1B+ row scale — Chris demonstrated benchmarks. Mike Reyes is supportive but wants a TCO comparison vs. their current Snowflake setup before formalizing. Sarah said 'this is the kind of thing we'd commit budget for in Q3.' Action items: Priya to send proposal with 50-seat pricing by 4/22 (done), Chris to provide TCO comparison by 5/1."
+  },
+  {
+    "id": "call_002",
+    "account_id": "acct_002",
+    "call_date": "2026-04-21",
+    "attendees": ["Tom Liu (Globex VP Eng)", "Priya Shah", "Anita Suresh (Helix SE)"],
+    "summary": "POC kickoff prep. Confirmed scope. Tom flagged competitive eval against Sentinel.",
+    "full_notes": "Tom is supportive and personally favors Helix from past experience, but corporate procurement policy requires multi-vendor eval for any deal over $500K. He believes the POC will demonstrate clear advantages. Mentioned Sentinel will get the same scope. He'd like us to lean into the manufacturing-specific features and the ML anomaly detection. Risk: Sentinel may underprice to win. Action: Anita to prepare manufacturing-tuned demo for kickoff."
+  },
+  {
+    "id": "call_003",
+    "account_id": "acct_003",
+    "call_date": "2026-03-25",
+    "attendees": ["Marcus Webb (Initech VP Procurement)", "Priya Shah"],
+    "summary": "Initial intro call. Marcus is cost-focused. Significant renewal risk.",
+    "full_notes": "First time meeting Marcus since he replaced Liz. He was direct: new CTO Hema Ramaswamy has a mandate to cut SaaS spend by 30% by year-end. Helix is on the review list. Marcus has no domain context on what we do — described our renewal as 'a $1.2M line item.' He asked for a usage report and pricing options. Did not want to schedule technical deep-dive. He said: 'if we can't get to a 30% reduction, we'll need to evaluate the market.' This is a serious churn risk. I need to find a path to either a 30% reduction (margin impact significant) or a champion at the engineering level. Need to identify who at Initech is using Helix daily."
+  },
+  {
+    "id": "call_004",
+    "account_id": "acct_004",
+    "call_date": "2026-04-18",
+    "attendees": ["Erlich Bachman (Pied Piper CEO)", "Priya Shah", "Dana Kim (Helix CSM)"],
+    "summary": "Onboarding escalation call. Erlich is frustrated. Risk of early churn.",
+    "full_notes": "Erlich was visibly frustrated. Three integration outages in the past month, multiple open tickets, SDK does not handle their event format gracefully. Dana acknowledged the pain and committed to dedicated engineering support for two weeks to stabilize. Erlich said 'I want to believe in this but my team is burning out fighting your tool.' Action: Dana to coordinate engineering support starting 4/22, weekly check-ins for next month. If not stabilized by 5/30, will need Priya involvement on commercial discussion."
+  },
+  {
+    "id": "call_005",
+    "account_id": "acct_005",
+    "call_date": "2026-04-10",
+    "attendees": ["Pepper Potts (Stark COO)", "Priya Shah", "Dana Kim (Helix CSM)"],
+    "summary": "Routine Q1 review. Stark is healthy. No issues.",
+    "full_notes": "Quarterly review per usual cadence. Usage is steady, no growth or contraction. Pepper's team is satisfied. No expansion conversations queued — they have what they need. Renewal in December is expected to be straightforward. Action: routine handoff to Dana for ongoing engagement."
+  }
+]

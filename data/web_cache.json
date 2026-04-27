@@ -1,0 +1,51 @@
+[
+  {
+    "title": "Acme Corporation reports record Q1 earnings, expansion into European retail",
+    "snippet": "Acme Corp announced Q1 2026 results showing 12% YoY revenue growth, citing data-driven supply chain improvements. CEO confirms plans for European expansion in H2.",
+    "url": "https://example-news.com/acme-q1-2026",
+    "published_at": "2026-04-20",
+    "tags": ["acme", "earnings", "retail"]
+  },
+  {
+    "title": "Globex Industries to invest $50M in connected manufacturing initiative",
+    "snippet": "Globex announced a major investment in IoT-enabled manufacturing telemetry. Vendor selection underway. CTO interview cites real-time anomaly detection as priority.",
+    "url": "https://example-news.com/globex-iot-2026",
+    "published_at": "2026-04-15",
+    "tags": ["globex", "manufacturing", "iot", "telemetry"]
+  },
+  {
+    "title": "Sentinel raises $200M Series D, targets enterprise observability",
+    "snippet": "Observability vendor Sentinel announced a $200M funding round to accelerate enterprise sales. Aggressive land-and-expand pricing strategy disclosed at investor day.",
+    "url": "https://example-news.com/sentinel-series-d",
+    "published_at": "2026-04-08",
+    "tags": ["sentinel", "competitor", "observability"]
+  },
+  {
+    "title": "Initech LLC announces 15% workforce reduction amid restructuring",
+    "snippet": "Fintech firm Initech laid off approximately 200 employees this week as part of cost discipline measures under new CTO Hema Ramaswamy. Engineering organization affected.",
+    "url": "https://example-news.com/initech-layoffs",
+    "published_at": "2026-04-21",
+    "tags": ["initech", "layoffs", "cost-cutting"]
+  },
+  {
+    "title": "Initech CTO Hema Ramaswamy outlines 'efficiency-first' tech strategy",
+    "snippet": "In a public LinkedIn post, Initech CTO Hema Ramaswamy outlined her priorities for the year: 'reducing infrastructure spend, consolidating vendors, and accelerating internal tooling.' Multiple SaaS contracts under review.",
+    "url": "https://example-linkedin.com/in/hema-ramaswamy",
+    "published_at": "2026-03-28",
+    "tags": ["initech", "cto", "vendor-consolidation"]
+  },
+  {
+    "title": "Pied Piper raises $40M Series B, scales engineering team",
+    "snippet": "Software startup Pied Piper closed a $40M Series B led by Sequoia. Funds will support hiring 80 engineers and scaling infrastructure. Founder Erlich Bachman cites focus on platform reliability.",
+    "url": "https://example-news.com/piedpiper-series-b",
+    "published_at": "2026-03-25",
+    "tags": ["pied piper", "piedpiper", "funding", "platform"]
+  },
+  {
+    "title": "Stark Industries wins $400M defense contract for autonomous systems",
+    "snippet": "Stark Industries announced a major defense contract for autonomous systems development over 5 years. Operations expansion confirmed.",
+    "url": "https://example-news.com/stark-defense-contract",
+    "published_at": "2026-04-12",
+    "tags": ["stark", "defense", "contract"]
+  }
+]

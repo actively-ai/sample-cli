@@ -1,0 +1,132 @@
+[
+  {
+    "id": "ticket_001",
+    "account_id": "acct_001",
+    "opened_at": "2026-04-09T10:30:00Z",
+    "closed_at": "2026-04-09T14:15:00Z",
+    "priority": "P2",
+    "subject": "Dashboard loading slowly for warehouse module preview",
+    "description": "User reports preview dashboards take 4-5 seconds to load. Resolved: caching configured.",
+    "status": "closed"
+  },
+  {
+    "id": "ticket_002",
+    "account_id": "acct_001",
+    "opened_at": "2026-03-22T09:00:00Z",
+    "closed_at": "2026-03-23T11:30:00Z",
+    "priority": "P3",
+    "subject": "Add team member access",
+    "description": "Add 3 team members with read-only access. Completed.",
+    "status": "closed"
+  },
+  {
+    "id": "ticket_003",
+    "account_id": "acct_002",
+    "opened_at": "2026-04-22T13:00:00Z",
+    "closed_at": null,
+    "priority": "P2",
+    "subject": "POC environment provisioning",
+    "description": "Need POC tenant provisioned for manufacturing telemetry eval. Coordinating with Anita.",
+    "status": "open"
+  },
+  {
+    "id": "ticket_004",
+    "account_id": "acct_002",
+    "opened_at": "2026-04-15T10:00:00Z",
+    "closed_at": "2026-04-16T15:45:00Z",
+    "priority": "P3",
+    "subject": "API documentation for sensor ingestion",
+    "description": "Need detailed API docs for Modbus-over-TCP sensor format. Sent docs and sample code.",
+    "status": "closed"
+  },
+  {
+    "id": "ticket_005",
+    "account_id": "acct_003",
+    "opened_at": "2026-04-23T16:00:00Z",
+    "closed_at": null,
+    "priority": "P0",
+    "subject": "Production query failures — payment processing pipeline",
+    "description": "Customer reports critical query failures in payment processing pipeline. Initial diagnosis: schema migration on our side caused incompatibility. Engineering investigating.",
+    "status": "open"
+  },
+  {
+    "id": "ticket_006",
+    "account_id": "acct_003",
+    "opened_at": "2026-04-19T11:00:00Z",
+    "closed_at": null,
+    "priority": "P1",
+    "subject": "Alerting reliability — multiple missed alerts",
+    "description": "Customer reports 3 incidents in 2 weeks where alerts did not fire. Investigation ongoing — possible config issue on customer side, possible bug.",
+    "status": "open"
+  },
+  {
+    "id": "ticket_007",
+    "account_id": "acct_003",
+    "opened_at": "2026-04-08T08:00:00Z",
+    "closed_at": "2026-04-12T17:00:00Z",
+    "priority": "P1",
+    "subject": "Authentication issues for analyst team",
+    "description": "Several analysts unable to log in. Resolved: SSO config drift after their IdP migration.",
+    "status": "closed"
+  },
+  {
+    "id": "ticket_008",
+    "account_id": "acct_003",
+    "opened_at": "2026-03-30T14:00:00Z",
+    "closed_at": "2026-04-05T16:00:00Z",
+    "priority": "P0",
+    "subject": "Data ingestion stopped",
+    "description": "Production data ingestion stopped for 6 hours. Root cause: our incident on the ingest side. Customer satisfaction impact.",
+    "status": "closed"
+  },
+  {
+    "id": "ticket_009",
+    "account_id": "acct_004",
+    "opened_at": "2026-04-22T09:00:00Z",
+    "closed_at": null,
+    "priority": "P1",
+    "subject": "SDK crashes on high event volume",
+    "description": "SDK crashes when processing more than ~5K events/sec. Customer event format includes nested arrays not handled gracefully. Engineering working on patch.",
+    "status": "open"
+  },
+  {
+    "id": "ticket_010",
+    "account_id": "acct_004",
+    "opened_at": "2026-04-17T19:30:00Z",
+    "closed_at": "2026-04-18T13:00:00Z",
+    "priority": "P1",
+    "subject": "Integration outage — event delivery delays",
+    "description": "Customer reports 2-hour delay in event delivery. Identified: queue back-pressure issue. Mitigated, monitoring.",
+    "status": "closed"
+  },
+  {
+    "id": "ticket_011",
+    "account_id": "acct_004",
+    "opened_at": "2026-04-09T11:00:00Z",
+    "closed_at": "2026-04-11T15:00:00Z",
+    "priority": "P2",
+    "subject": "Configuration help — custom event types",
+    "description": "Onboarding question: how to define custom event types for their domain model. Resolved: docs + 1:1 walkthrough.",
+    "status": "closed"
+  },
+  {
+    "id": "ticket_012",
+    "account_id": "acct_004",
+    "opened_at": "2026-03-15T10:00:00Z",
+    "closed_at": "2026-03-15T14:00:00Z",
+    "priority": "P3",
+    "subject": "Initial setup — API key provisioning",
+    "description": "Initial setup support. Completed.",
+    "status": "closed"
+  },
+  {
+    "id": "ticket_013",
+    "account_id": "acct_005",
+    "opened_at": "2026-04-02T09:00:00Z",
+    "closed_at": "2026-04-02T11:30:00Z",
+    "priority": "P3",
+    "subject": "Add new alert recipient",
+    "description": "Add alerts to new on-call rotation. Completed.",
+    "status": "closed"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "email_001",
+    "account_id": "acct_001",
+    "sent_at": "2026-04-22T14:30:00Z",
+    "direction": "inbound",
+    "from_addr": "sarah.chen@acme.com",
+    "to_addr": "priya@helixcloud.com",
+    "subject": "Re: Q3 expansion — data warehouse module",
+    "body": "Priya — thanks for the demo last week. The team is impressed. We're going to formalize budget for the warehouse module in our Q3 planning cycle (June). Can you put together a proposal with pricing for ~50 seats? We'd want a phased rollout starting July."
+  },
+  {
+    "id": "email_002",
+    "account_id": "acct_001",
+    "sent_at": "2026-04-15T10:15:00Z",
+    "direction": "outbound",
+    "from_addr": "priya@helixcloud.com",
+    "to_addr": "sarah.chen@acme.com",
+    "subject": "Demo follow-up + materials",
+    "body": "Sarah — great call Tuesday. Attaching the deck and the technical reference architecture. Let me know if you want me to come on-site for the architecture review with your team. We're flexible on dates in May."
+  },
+  {
+    "id": "email_003",
+    "account_id": "acct_001",
+    "sent_at": "2026-04-08T09:00:00Z",
+    "direction": "inbound",
+    "from_addr": "sarah.chen@acme.com",
+    "to_addr": "priya@helixcloud.com",
+    "subject": "Renewal — early signal",
+    "body": "FYI we're tracking a smooth renewal in September. No surprises expected on our side. The new VP of Data starts in May — I'll loop her in."
+  },
+  {
+    "id": "email_004",
+    "account_id": "acct_002",
+    "sent_at": "2026-04-24T16:45:00Z",
+    "direction": "inbound",
+    "from_addr": "tom.liu@globex.com",
+    "to_addr": "priya@helixcloud.com",
+    "subject": "Manufacturing telemetry POC — competitive eval",
+    "body": "Priya — quick heads up: leadership asked us to also evaluate Sentinel's offering as part of the POC scope. Nothing personal, it's a procurement requirement for any deal over $500K. Can you send updated pricing for the manufacturing module assuming 200 sensors?"
+  },
+  {
+    "id": "email_005",
+    "account_id": "acct_002",
+    "sent_at": "2026-04-19T11:20:00Z",
+    "direction": "outbound",
+    "from_addr": "priya@helixcloud.com",
+    "to_addr": "tom.liu@globex.com",
+    "subject": "Re: POC scope confirmation",
+    "body": "Tom — confirmed for the manufacturing telemetry POC starting May 6. Our SE Anita will lead. Let me know if you want me on the kickoff."
+  },
+  {
+    "id": "email_006",
+    "account_id": "acct_002",
+    "sent_at": "2026-04-12T08:30:00Z",
+    "direction": "inbound",
+    "from_addr": "tom.liu@globex.com",
+    "to_addr": "priya@helixcloud.com",
+    "subject": "POC scope",
+    "body": "Hi Priya — we'd like to formally scope the POC. Use case: real-time telemetry from 200 sensors across 4 plants, alerting on anomalies, basic dashboards. Two-week eval window. Who's our SE?"
+  },
+  {
+    "id": "email_007",
+    "account_id": "acct_003",
+    "sent_at": "2026-04-25T17:10:00Z",
+    "direction": "outbound",
+    "from_addr": "priya@helixcloud.com",
+    "to_addr": "marcus.webb@initech.com",
+    "subject": "Re: Renewal pricing discussion",
+    "body": "Marcus — following up on my voicemail and last two emails. Renewal is May 30 and we have a few options to discuss. Happy to come on-site or do a call this week or next."
+  },
+  {
+    "id": "email_008",
+    "account_id": "acct_003",
+    "sent_at": "2026-04-18T13:00:00Z",
+    "direction": "inbound",
+    "from_addr": "marcus.webb@initech.com",
+    "to_addr": "priya@helixcloud.com",
+    "subject": "Re: Renewal pricing discussion",
+    "body": "Priya — I'll be honest, our directive from the new CTO is to reduce SaaS spend by 30% across the board. Your renewal is on the list for review. We'd need to see meaningful pricing concessions or we'll need to evaluate alternatives. Let me know what's possible."
+  },
+  {
+    "id": "email_009",
+    "account_id": "acct_003",
+    "sent_at": "2026-04-10T09:45:00Z",
+    "direction": "outbound",
+    "from_addr": "priya@helixcloud.com",
+    "to_addr": "marcus.webb@initech.com",
+    "subject": "Renewal pricing discussion",
+    "body": "Hi Marcus — congrats on the new role. With Liz's departure, I want to make sure we have a smooth handoff into the renewal cycle. Renewal date is May 30. Can we set up a 30-min call to walk through your current usage and renewal options?"
+  },
+  {
+    "id": "email_010",
+    "account_id": "acct_003",
+    "sent_at": "2026-02-12T15:30:00Z",
+    "direction": "inbound",
+    "from_addr": "liz.park@initech.com",
+    "to_addr": "priya@helixcloud.com",
+    "subject": "Moving on",
+    "body": "Priya — wanted to give you a heads up that I'm leaving Initech effective Feb 28. It's been great working with you and the Helix team. My replacement on the renewal will be Marcus Webb in procurement — I've briefed him. Take care."
+  },
+  {
+    "id": "email_011",
+    "account_id": "acct_004",
+    "sent_at": "2026-04-23T19:00:00Z",
+    "direction": "inbound",
+    "from_addr": "erlich@piedpiper.com",
+    "to_addr": "priya@helixcloud.com",
+    "subject": "Honestly considering canceling",
+    "body": "Priya — I love you, but the past month has been brutal. We've had three integration outages, our team can't get the SDK to work with our event format, and support takes 48 hours to respond. We're a startup, we can't lose this kind of time. Help me understand why we shouldn't just rip this out."
+  },
+  {
+    "id": "email_012",
+    "account_id": "acct_004",
+    "sent_at": "2026-04-17T14:20:00Z",
+    "direction": "inbound",
+    "from_addr": "erlich@piedpiper.com",
+    "to_addr": "priya@helixcloud.com",
+    "subject": "More integration headaches",
+    "body": "Priya — another P1 ticket open since Tuesday. SDK choking on our event volume. Can we get someone on a call this week?"
+  },
+  {
+    "id": "email_013",
+    "account_id": "acct_004",
+    "sent_at": "2026-03-02T10:00:00Z",
+    "direction": "outbound",
+    "from_addr": "priya@helixcloud.com",
+    "to_addr": "erlich@piedpiper.com",
+    "subject": "Welcome to Helix!",
+    "body": "Erlich — congrats on going live. Your CSM Dana will be your primary point of contact for onboarding. Anything you need from me, just call."
+  },
+  {
+    "id": "email_014",
+    "account_id": "acct_005",
+    "sent_at": "2026-04-05T11:00:00Z",
+    "direction": "inbound",
+    "from_addr": "p.potts@stark.com",
+    "to_addr": "priya@helixcloud.com",
+    "subject": "Q1 review — all good",
+    "body": "Priya — confirming Q1 review next Friday at 2pm ET. No major issues to discuss; I'll have the usual ops team in the room. Looking forward to it."
+  },
+  {
+    "id": "email_015",
+    "account_id": "acct_005",
+    "sent_at": "2026-03-28T16:00:00Z",
+    "direction": "outbound",
+    "from_addr": "priya@helixcloud.com",
+    "to_addr": "p.potts@stark.com",
+    "subject": "Q1 review scheduling",
+    "body": "Pepper — proposing April 10 at 2pm ET for the Q1 review. Standard agenda, ~45 min. Let me know if that works."
+  }
+]

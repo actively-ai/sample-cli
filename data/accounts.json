@@ -1,0 +1,62 @@
+[
+  {
+    "id": "acct_001",
+    "name": "Acme Corporation",
+    "industry": "Retail",
+    "arr_usd": 2000000,
+    "renewal_date": "2026-09-15",
+    "ae": "Priya Shah",
+    "primary_contact_name": "Sarah Chen",
+    "primary_contact_role": "CTO",
+    "primary_contact_email": "sarah.chen@acme.com",
+    "notes": "Long-time customer since 2022. Strong relationship. Possible expansion to data warehouse module."
+  },
+  {
+    "id": "acct_002",
+    "name": "Globex Industries",
+    "industry": "Manufacturing",
+    "arr_usd": 800000,
+    "renewal_date": "2026-11-01",
+    "ae": "Priya Shah",
+    "primary_contact_name": "Tom Liu",
+    "primary_contact_role": "VP Engineering",
+    "primary_contact_email": "tom.liu@globex.com",
+    "notes": "Active expansion conversation for new manufacturing telemetry use case. Evaluating Sentinel as alternative."
+  },
+  {
+    "id": "acct_003",
+    "name": "Initech LLC",
+    "industry": "Fintech",
+    "arr_usd": 1200000,
+    "renewal_date": "2026-05-30",
+    "ae": "Priya Shah",
+    "primary_contact_name": "Marcus Webb",
+    "primary_contact_role": "VP Procurement",
+    "primary_contact_email": "marcus.webb@initech.com",
+    "notes": "Original champion (Liz Park, CTO) left in February. New contact Marcus from procurement. Cost-cutting mandate from new CTO."
+  },
+  {
+    "id": "acct_004",
+    "name": "Pied Piper",
+    "industry": "Software",
+    "arr_usd": 300000,
+    "renewal_date": "2027-03-12",
+    "ae": "Priya Shah",
+    "primary_contact_name": "Erlich Bachman",
+    "primary_contact_role": "CEO",
+    "primary_contact_email": "erlich@piedpiper.com",
+    "notes": "Just signed in February. Onboarding has been rocky — multiple integration issues."
+  },
+  {
+    "id": "acct_005",
+    "name": "Stark Industries",
+    "industry": "Defense",
+    "arr_usd": 3000000,
+    "renewal_date": "2026-12-20",
+    "ae": "Priya Shah",
+    "primary_contact_name": "Pepper Potts",
+    "primary_contact_role": "COO",
+    "primary_contact_email": "p.potts@stark.com",
+    "notes": "Largest account. Stable. Quarterly reviews are routine."
+  }
+]
